@@ -2134,30 +2134,41 @@ textarea {
   }
 
   .lightbox__dialog {
+    display: flex;
+    flex-direction: column;
+    max-height: 90vh;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .lightbox__media {
-    max-height: 54vh;
-    padding: 1rem 1rem 0.5rem;
+    flex-shrink: 0;
+    height: auto;
+    max-height: none;
+    padding: 1.25rem 1.25rem 0.85rem;
     background: var(--bg-peach-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .lightbox__media img {
     min-height: 0;
-    height: auto;
+    height: 46vh;
+    max-height: 400px;
     width: auto;
     max-width: 100%;
-    max-height: 50vh;
     object-fit: contain;
     object-position: center center;
-    border-radius: 22px;
+    border-radius: 24px;
     border: 3px solid var(--surface-white);
     box-shadow: var(--shadow-soft);
   }
 
   .lightbox__body {
-    padding: 2.6rem 1.5rem 1.5rem;
+    flex-shrink: 0;
+    overflow-y: visible;
+    padding: 1.5rem 1.5rem 1.8rem;
   }
 
   .contact__form-card {
