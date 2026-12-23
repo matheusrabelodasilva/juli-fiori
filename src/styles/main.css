@@ -1814,7 +1814,7 @@ textarea {
   max-height: 86vh;
   min-height: 360px;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 55%;
 }
 
 .lightbox__nav {
@@ -2135,9 +2135,20 @@ textarea {
     overflow-y: auto;
   }
 
+  .lightbox__media {
+    max-height: 52vh;
+    padding: 0.75rem 0.75rem 0;
+    background: var(--bg-peach-soft);
+  }
+
   .lightbox__media img {
-    min-height: 240px;
-    max-height: 300px;
+    min-height: 0;
+    height: auto;
+    max-height: 50vh;
+    width: 100%;
+    object-fit: contain;
+    object-position: center center;
+    border-radius: var(--radius-sm);
   }
 
   .lightbox__body {
