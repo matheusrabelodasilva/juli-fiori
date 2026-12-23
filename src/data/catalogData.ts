@@ -1,7 +1,7 @@
 import { AtelierConfig } from "../models/AtelierConfig";
 import { Category } from "../models/Category";
 import type { ArtisanProduct } from "../models/ArtisanProduct";
-import { BagProduct, BlouseProduct } from "../models/ProductVariants";
+import { BagProduct } from "../models/ProductVariants";
 
 /**
  * ==========================================================================
@@ -19,10 +19,10 @@ export const ATELIER_CONFIG = new AtelierConfig({
 export const PORTFOLIO_CATEGORIES: Category[] = [
   new Category({
     id: "todos",
-    label: "Todas as Peças",
-    title: "Acervo Completo Juli Fiori",
+    label: "Todas as Bolsas",
+    title: "Acervo de Bolsas Juli Fiori",
     description:
-      "Clique na setinha de cada peça para ver todos os ângulos ou amplie a foto para admirar os detalhes dos pontos.",
+      "Clique na setinha de cada bolsa para ver todos os ângulos ou amplie a foto para conhecer sua história.",
   }),
   new Category({
     id: "bolsas",
@@ -31,18 +31,10 @@ export const PORTFOLIO_CATEGORIES: Category[] = [
     description:
       "Bolsas artesanais tecidas à mão — use a setinha em cada carta para conferir todas as fotos do modelo.",
   }),
-  new Category({
-    id: "blusas",
-    label: "Blusas",
-    title: "Blusas em Crochê",
-    description:
-      "Blusas feitas à mão com caimento leve e acabamento artesanal.",
-  }),
 ];
 
 /**
- * Peças reais do ateliê Juli Fiori — cada peça reúne suas próprias fotos
- * em um deck interativo e sua história autoral exibida ao ampliar.
+ * Peças reais do ateliê Juli Fiori — foco exclusivo nas bolsas artesanais.
  */
 export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
   new BagProduct({
@@ -79,15 +71,5 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
     story:
       "“Particularmente a minha favorita, adorei o processo de fazer ela e hoje uso ela em todo canto!” 🧶🖤✨",
     images: ["images/real-bolsa-preta-1.jpg", "images/real-bolsa-preta-2.jpg"],
-  }),
-  new BlouseProduct({
-    id: 5,
-    title: "Top Vivace ❤️‍🔥",
-    story:
-      "“Essa foi uma peça que me pegou desde o início. Ela me acompanhou durante um semestre inteiro da faculdade e toda vez que eu sentava para continuar a sua confecção, eu sentia que estava brevemente livre do meu papel de universitária, mesmo que por uns instantes. Amo a cor vibrante que ela tem ❤️‍🔥”",
-    images: [
-      "images/real-blusa-vermelha-1.jpg",
-      "images/real-blusa-vermelha-2.jpg",
-    ],
   }),
 ];

@@ -7,19 +7,16 @@ import {
 import { AtelierConfig } from "../src/models/AtelierConfig";
 import { OrderInquiry } from "../src/models/OrderInquiry";
 import { OrderSeasonPolicy } from "../src/models/OrderSeasonPolicy";
-import { BagProduct, BlouseProduct } from "../src/models/ProductVariants";
+import { BagProduct } from "../src/models/ProductVariants";
 import { CatalogRepository } from "../src/services/CatalogRepository";
 import { WhatsAppService } from "../src/services/WhatsAppService";
 
 describe("Domínio POO — Juli Fiori", () => {
   it("aplica herança, polimorfismo e múltiplas fotos em cada variante de ArtisanProduct", () => {
     const bag = PORTFOLIO_PRODUCTS.find((p) => p instanceof BagProduct);
-    const blouse = PORTFOLIO_PRODUCTS.find((p) => p instanceof BlouseProduct);
 
     expect(bag).toBeDefined();
-    expect(blouse).toBeDefined();
     expect(bag!.getPieceKind()).toBe("bolsa");
-    expect(blouse!.getPieceKind()).toBe("blusa");
     expect(bag!.photoCount).toBeGreaterThanOrEqual(2);
     expect(bag!.getImageAt(0)).toBe(bag!.coverImage);
     expect(bag!.getImageAt(bag!.photoCount)).toBe(bag!.coverImage);
@@ -28,14 +25,12 @@ describe("Domínio POO — Juli Fiori", () => {
   it("filtra e contabiliza peças corretamente no CatalogRepository", () => {
     const repo = new CatalogRepository(PORTFOLIO_CATEGORIES, PORTFOLIO_PRODUCTS);
 
-    expect(repo.countByCategory("todos")).toBe(5);
+    expect(repo.countByCategory("todos")).toBe(4);
     expect(repo.countByCategory("bolsas")).toBe(4);
-    expect(repo.countByCategory("blusas")).toBe(1);
     expect(repo.findProductById(1)?.title).toBe("Bolsa Intreccio");
     expect(repo.findProductById(2)?.title).toContain("Bolsa Dalia");
     expect(repo.findProductById(3)?.title).toContain("Bolsa Moonshadow");
     expect(repo.findProductById(4)?.title).toContain("Bolsa Notte");
-    expect(repo.findProductById(5)?.title).toContain("Top Vivace");
     expect(PORTFOLIO_PRODUCTS.every((p) => p.story.trim().length > 0)).toBe(true);
   });
 

@@ -647,6 +647,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center center;
 }
 
 .hero__floating-note {
@@ -737,6 +738,7 @@ textarea {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center center;
 }
 
 /* Etiqueta artesanal estilo papel creme inspirada na 2ª imagem */
@@ -1974,10 +1976,24 @@ textarea {
 
   .hero__showcase {
     order: -1;
+    width: 100%;
+    max-width: 360px;
+    margin-inline: auto;
   }
 
   .hero__arch-frame {
     max-width: 360px;
+    margin-inline: auto;
+  }
+
+  .about__media {
+    width: 100%;
+    max-width: 380px;
+    margin-inline: auto;
+  }
+
+  .about__frame {
+    margin-inline: auto;
   }
 
   .portfolio-grid {
@@ -2040,14 +2056,66 @@ textarea {
     padding-top: 6.8rem;
   }
 
+  .hero__showcase {
+    max-width: 310px;
+    margin-inline: auto;
+  }
+
+  .hero__arch-backdrop {
+    inset: 10px -8px -10px 8px;
+  }
+
+  .hero__arch-stitch {
+    inset: -8px;
+  }
+
   .hero__floating-note {
-    left: 0;
+    left: 50%;
+    transform: translateX(-50%);
     bottom: 12px;
+    width: calc(100% - 24px);
+    max-width: 260px;
+    text-align: center;
   }
 
   .crochet-flower--hero {
-    width: 58px;
-    right: 0;
+    width: 54px;
+    right: -6px;
+  }
+
+  .about__media {
+    max-width: 310px;
+    margin-inline: auto;
+  }
+
+  .crochet-flower--about {
+    width: 52px;
+    left: -8px;
+    top: -16px;
+  }
+
+  .hang-tag {
+    right: -6px;
+    bottom: 14px;
+  }
+
+  .portfolio-grid {
+    justify-items: center;
+  }
+
+  .piece-deck {
+    width: 100%;
+    max-width: 340px;
+    min-height: 460px;
+    margin-inline: auto;
+  }
+
+  .deck-card--back {
+    transform: translate(5px, 7px) rotate(1.2deg) scale(0.98);
+  }
+
+  .deck-photo__media img {
+    object-position: center center;
   }
 
   .category-banner {
