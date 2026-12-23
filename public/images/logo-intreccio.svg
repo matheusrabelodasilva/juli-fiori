@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" fill="none" aria-hidden="true">
+  <!-- Novelo de linha em rosa framboesa -->
+  <circle cx="34" cy="34" r="22" stroke="#E94E81" stroke-width="3.2" fill="#FFF3EE" />
+  <!-- Fios cruzados do novelo -->
+  <path d="M16 25C25 18 41 18 52 26" stroke="#E94E81" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M13 33C24 26 42 26 55 34" stroke="#E94E81" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M16 42C27 36 42 36 53 43" stroke="#E94E81" stroke-width="2.4" stroke-linecap="round" />
+  <path d="M24 14C20 26 22 40 31 54" stroke="#EB6A1E" stroke-width="2.4" stroke-linecap="round" opacity="0.85" />
+  <path d="M37 13C33 25 36 39 45 52" stroke="#E94E81" stroke-width="2.4" stroke-linecap="round" />
+  <!-- Linha solta formando um coração delicado -->
+  <path d="M48 51C62 56 76 47 83 36C89 27 89 16 81 14C75 12.5 70 18 70 23C70 18 65 12.5 59 14C51 16 51 27 57 36C65 48 84 44 98 48C106 50 112 46 114 40" stroke="#E94E81" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

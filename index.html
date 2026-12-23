@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juli Fiori | Ateliê de Crochê</title>
+  <meta
+    name="description"
+    content="Juli Fiori — Ateliê de Crochê feito ponto a ponto. Bolsas e blusas artesanais com entrega pessoalmente em Campos do Jordão e São José dos Campos."
+  />
+  <meta name="theme-color" content="#FFF9F4" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;"
+  />
+  <link rel="icon" type="image/jpeg" href="images/logo-juli-fiori.jpg" />
+
+  <!-- Tipografia Harmonizada: Caligrafia Elegante + Serifa Editorial + Sans Despojada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <!-- Navegação Superior Fixa -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#inicio" class="brand" aria-label="Juli Fiori — Página Inicial">
+        <img
+          src="images/logo-juli-fiori.jpg"
+          alt="Logo Juli Fiori — Ateliê de Crochê"
+          class="brand__emblem"
+        />
+        <span class="brand__text">
+          <strong class="brand__name" data-config="brandName">Juli Fiori</strong>
+          <small class="brand__tagline" data-config="brandTagline">Ateliê de Crochê</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#inicio" class="nav-link active">Início</a>
+        <a href="#atelier" class="nav-link">O Ateliê</a>
+        <a href="#portfolio" class="nav-link">Portfólio</a>
+        <a href="#processo" class="nav-link">Como Funciona</a>
+        <a href="#encomendas" class="btn btn--primary btn--sm nav-cta">Fazer Pedido</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Editorial Autoral com Fitas Rosas e Motivos de Crochê -->
+    <section class="hero" id="inicio">
+      <!-- Fitas onduladas decorativas inspiradas nas imagens enviadas -->
+      <svg class="hero__ribbon hero__ribbon--top-left" viewBox="0 0 360 320" fill="none" aria-hidden="true">
+        <path d="M-20,-10 C95,10 175,65 130,155 C95,225 25,235 -20,305 L-20,-10 Z" fill="#FBC2D4" opacity="0.65" />
+        <path d="M-20,-10 C70,0 135,45 100,120 C70,185 15,195 -20,250 L-20,-10 Z" fill="#E94E81" opacity="0.78" />
+        <path d="M-20,-10 C45,-5 95,28 70,82 C50,126 10,132 -20,165 L-20,-10 Z" fill="#FFC8A2" opacity="0.85" />
+        <path d="M-20,-10 C22,-8 62,15 44,50 C30,78 5,84 -20,104 L-20,-10 Z" fill="#EB6A1E" opacity="0.88" />
+      </svg>
+
+      <svg class="hero__ribbon hero__ribbon--bottom-right" viewBox="0 0 380 260" fill="none" aria-hidden="true">
+        <path d="M390,270 C285,250 220,200 250,125 C275,62 340,48 390,0 L390,270 Z" fill="#FFC8A2" opacity="0.55" />
+        <path d="M390,270 C310,255 255,212 282,150 C304,100 352,92 390,52 L390,270 Z" fill="#FBC2D4" opacity="0.72" />
+        <path d="M390,270 C335,260 296,225 316,178 C332,140 365,134 390,106 L390,270 Z" fill="#E94E81" opacity="0.78" />
+      </svg>
+
+      <div class="hero__bg-blob hero__bg-blob--peach" aria-hidden="true"></div>
+      <div class="hero__bg-blob hero__bg-blob--rose" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill-eyebrow reveal">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" fill="#EB6A1E" />
+              <circle cx="12" cy="5.5" r="3.5" fill="#E94E81" />
+              <circle cx="18.2" cy="10" r="3.5" fill="#E94E81" />
+              <circle cx="15.8" cy="17.2" r="3.5" fill="#E94E81" />
+              <circle cx="8.2" cy="17.2" r="3.5" fill="#E94E81" />
+              <circle cx="5.8" cy="10" r="3.5" fill="#E94E81" />
+            </svg>
+            Ateliê de Crochê
+          </span>
+
+          <h1 class="hero__title reveal">
+            Fios que contam histórias em cada <em class="script-accent">ponto</em>.
+          </h1>
+
+          <!-- Linha delicada com coração abaixo do título -->
+          <svg class="thread-flourish thread-flourish--left reveal" viewBox="0 0 220 34" fill="none" aria-hidden="true">
+            <path
+              d="M4 22 C45 28 76 12 96 18 C105 21 108 11 103 7 C99 4 94 7 94 11 C94 7 89 4 85 7 C80 11 84 20 96 25 C124 34 166 16 216 20"
+              stroke="#E94E81"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <circle cx="216" cy="20" r="3" fill="#EB6A1E" />
+          </svg>
+
+          <p class="hero__subtitle reveal">
+            Peças autorais em crochê criadas à mão com calma, cor e afeto.
+            Escolha seu modelo favorito no acervo ou personalize a paleta de fios do seu jeito — sem cadastros, direto no atendimento humano.
+          </p>
+
+          <div class="hero__actions reveal">
+            <a href="#portfolio" class="btn btn--primary">Explorar Portfólio</a>
+            <a href="#encomendas" class="btn btn--outline">Montar Encomenda</a>
+          </div>
+
+          <div class="hero__trust reveal">
+            <div class="trust-chip">
+              <span class="trust-chip__dot trust-chip__dot--orange" aria-hidden="true"></span>
+              <span>100% feito à mão</span>
+            </div>
+            <div class="trust-chip">
+              <span class="trust-chip__dot trust-chip__dot--rose" aria-hidden="true"></span>
+              <span>Paleta personalizável</span>
+            </div>
+            <div class="trust-chip">
+              <span class="trust-chip__dot trust-chip__dot--peach" aria-hidden="true"></span>
+              <span>Campos do Jordão &amp; São José dos Campos</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__showcase reveal">
+          <div class="hero__arch-backdrop" aria-hidden="true"></div>
+          <div class="hero__arch-stitch" aria-hidden="true"></div>
+
+          <!-- Florzinha de crochê flutuante no topo direito do arco -->
+          <svg class="crochet-flower crochet-flower--hero" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <circle cx="40" cy="18" r="14" fill="#FBC2D4" stroke="#E94E81" stroke-width="2" />
+            <circle cx="61" cy="33" r="14" fill="#FBC2D4" stroke="#E94E81" stroke-width="2" />
+            <circle cx="53" cy="58" r="14" fill="#FBC2D4" stroke="#E94E81" stroke-width="2" />
+            <circle cx="27" cy="58" r="14" fill="#FBC2D4" stroke="#E94E81" stroke-width="2" />
+            <circle cx="19" cy="33" r="14" fill="#FBC2D4" stroke="#E94E81" stroke-width="2" />
+            <circle cx="40" cy="40" r="13" fill="#FFC8A2" stroke="#EB6A1E" stroke-width="2.2" />
+            <circle cx="40" cy="40" r="5" fill="#FFF9F4" />
+          </svg>
+
+          <!-- Estrelinha/ponto fofo no canto esquerdo -->
+          <svg class="cute-sparkle cute-sparkle--hero" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 2 L21.5 14.5 L34 18 L21.5 21.5 L18 34 L14.5 21.5 L2 18 L14.5 14.5 Z" fill="#EB6A1E" opacity="0.85" />
+          </svg>
+
+          <div class="hero__arch-frame">
+            <img
+              src="images/real-bolsa-intreccio-1.jpg"
+              alt="Bolsa Intreccio em crochê artesanal nas cores laranja, rosa e branco com plaquinha Juli Fiori"
+              class="hero__img"
+            />
+          </div>
+
+          <div class="hero__floating-note">
+            <span class="hero__note-script">feito com carinho</span>
+            <strong>Cada peça leva tempo, cuidado e identidade única.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fitas Onduladas Coloridas (Divisor Hero -> Ateliê) -->
+    <div class="ribbon-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path
+          d="M0,26 C220,96 470,0 740,56 C1000,110 1240,12 1440,52 L1440,120 L0,120 Z"
+          fill="#E94E81"
+          opacity="0.22"
+        />
+        <path
+          d="M0,48 C260,6 560,104 880,44 C1120,0 1310,68 1440,38 L1440,120 L0,120 Z"
+          fill="#FBC2D4"
+          opacity="0.7"
+        />
+        <path
+          d="M0,66 C320,106 620,24 940,74 C1180,112 1340,46 1440,66 L1440,120 L0,120 Z"
+          fill="#FFC8A2"
+          opacity="0.72"
+        />
+        <path
+          d="M0,90 C360,54 720,118 1080,76 C1260,55 1370,82 1440,76 L1440,120 L0,120 Z"
+          fill="#FDF1E7"
+        />
+      </svg>
+    </div>
+
+    <!-- Sobre o Ateliê -->
+    <section class="section about" id="atelier">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <!-- Florzinha decorativa no canto superior esquerdo -->
+          <svg class="crochet-flower crochet-flower--about" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <circle cx="40" cy="18" r="14" fill="#FFE0EB" stroke="#E94E81" stroke-width="2" />
+            <circle cx="61" cy="33" r="14" fill="#FFE0EB" stroke="#E94E81" stroke-width="2" />
+            <circle cx="53" cy="58" r="14" fill="#FFE0EB" stroke="#E94E81" stroke-width="2" />
+            <circle cx="27" cy="58" r="14" fill="#FFE0EB" stroke="#E94E81" stroke-width="2" />
+            <circle cx="19" cy="33" r="14" fill="#FFE0EB" stroke="#E94E81" stroke-width="2" />
+            <circle cx="40" cy="40" r="12" fill="#EB6A1E" />
+            <circle cx="40" cy="40" r="4.5" fill="#FFF9F4" />
+          </svg>
+
+          <div class="about__frame">
+            <img
+              src="images/about-atelier.jpg"
+              alt="Mãos artesanais tecendo crochê em algodão creme, pêssego e rosa com agulha de madeira"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Etiqueta artesanal pendurada -->
+          <div class="hang-tag">
+            <span class="hang-tag__hole" aria-hidden="true"></span>
+            <span class="hang-tag__script">Juli Fiori</span>
+            <span class="hang-tag__sub">100% artesanal</span>
+            <span class="hang-tag__heart" aria-hidden="true">♡</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow">O Ateliê</span>
+          <h2 class="section__title">
+            O tempo das mãos, a maciez dos <em class="script-accent">fios</em>.
+          </h2>
+          <p class="about__lead">
+            A <span class="script-accent script-accent--inline">Juli Fiori</span> nasceu do sonho de uma universitária de transformar um hobby apaixonante em arte e trabalho — unindo fios, cores e histórias em peças feitas fora da pressa industrial.
+          </p>
+          <p class="about__text">
+            Cada bolsa, roupa, acessório ou item de casa nasce com calma, evitando desperdício e permitindo que você escolha os tons que mais combinam com o seu estilo. Trabalhamos com tramas bem estruturadas e acabamento impecável em cada arremate.
+          </p>
+
+          <div class="about__pillars">
+            <article class="pillar-card">
+              <div class="pillar-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 21s-7-4.5-9-9.2C1.4 8 3.8 4.5 7.4 4.5c2 0 3.6 1.1 4.6 2.6 1-1.5 2.6-2.6 4.6-2.6 3.6 0 6 3.5 4.4 7.3C19 16.5 12 21 12 21z" />
+                </svg>
+              </div>
+              <div>
+                <h3>Feito Ponto a Ponto</h3>
+                <p>Sem produção em massa: cada peça é tecida individualmente com atenção a cada detalhe.</p>
+              </div>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-card__icon pillar-card__icon--rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M5.5 8.5c4-2 9-2 13 0M4 13c5-2.5 11-2.5 16 0M7 17.5c3.5-1.5 6.5-1.5 10 0" />
+                </svg>
+              </div>
+              <div>
+                <h3>Cartela Personalizável</h3>
+                <p>Gostou de um modelo mas prefere em outro tom? Combinamos os fios antes de começar.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Decorativa Pastel (Fita de Ateliê) -->
+    <div class="artisan-tape" aria-hidden="true">
+      <div class="artisan-tape__track">
+        <span>✿ Feito à mão</span>
+        <span>♡ Pontos com afeto</span>
+        <span>✿ Cores sob encomenda</span>
+        <span>♡ Crochê autoral</span>
+        <span>✿ Campos do Jordão &amp; São José dos Campos</span>
+        <span>♡ Juli Fiori Ateliê</span>
+        <span>✿ Feito à mão</span>
+        <span>♡ Pontos com afeto</span>
+        <span>✿ Cores sob encomenda</span>
+        <span>♡ Crochê autoral</span>
+        <span>✿ Campos do Jordão &amp; São José dos Campos</span>
+        <span>♡ Juli Fiori Ateliê</span>
+      </div>
+    </div>
+
+    <!-- Portfólio Dinâmico com Abas -->
+    <section class="section portfolio" id="portfolio">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Acervo Selecionado</span>
+          <h2 class="section__title">Nosso <em class="script-accent">Portfólio</em></h2>
+          <svg class="thread-flourish thread-flourish--center" viewBox="0 0 220 32" fill="none" aria-hidden="true">
+            <path
+              d="M10 18 C52 24 84 12 105 18 C113 21 117 11 112 7 C108 4 104 7 104 11 C104 7 99 4 95 7 C90 11 94 19 105 24 C132 32 172 14 210 18"
+              stroke="#E94E81"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <p class="section__subtitle">
+            Navegue pelas categorias e use a setinha em cada peça para conferir todas as fotos dos nossos modelos.
+          </p>
+        </div>
+
+        <!-- Abas renderizadas dinamicamente via PortfolioGalleryComponent -->
+        <div
+          class="tabs-wrapper reveal"
+          role="tablist"
+          aria-label="Categorias do portfólio de crochê"
+          id="portfolioTabs"
+        ></div>
+
+        <!-- Grid de peças renderizado via PortfolioGalleryComponent -->
+        <div class="portfolio-grid" id="portfolioGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Fitas Onduladas (Divisor Portfólio -> Processo) -->
+    <div class="ribbon-divider ribbon-divider--blush" aria-hidden="true">
+      <svg viewBox="0 0 1440 96" preserveAspectRatio="none">
+        <path
+          d="M0,44 C320,96 640,4 980,54 C1180,82 1330,28 1440,44 L1440,96 L0,96 Z"
+          fill="#FBC2D4"
+          opacity="0.55"
+        />
+        <path
+          d="M0,64 C360,20 720,96 1080,48 C1260,24 1360,56 1440,48 L1440,96 L0,96 Z"
+          fill="#FFF0F5"
+        />
+      </svg>
+    </div>
+
+    <!-- Como Funcionam as Encomendas -->
+    <section class="section process" id="processo">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="eyebrow">Regras do Ateliê</span>
+          <h2 class="section__title">Como funcionam as <em class="script-accent">encomendas?</em></h2>
+          <svg class="thread-flourish thread-flourish--center" viewBox="0 0 220 32" fill="none" aria-hidden="true">
+            <path
+              d="M10 18 C52 24 84 12 105 18 C113 21 117 11 112 7 C108 4 104 7 104 11 C104 7 99 4 95 7 C90 11 94 19 105 24 C132 32 172 14 210 18"
+              stroke="#EB6A1E"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
+          <p class="section__subtitle">
+            Nossa produção é 100% artesanal e segue um calendário especial para garantir dedicação em cada ponto.
+          </p>
+        </div>
+
+        <div class="process-grid process-grid--rules">
+          <article class="step-card reveal">
+            <span class="step-card__pill step-card__pill--rose">Períodos de encomenda</span>
+            <h3>Dezembro &amp; Janeiro • Junho &amp; Julho</h3>
+            <p>
+              Recebemos encomendas personalizadas apenas em <strong>dezembro e janeiro</strong>, e em <strong>junho e julho</strong>.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-card__pill step-card__pill--orange">Nos outros meses</span>
+            <h3>Peças da Vitrine</h3>
+            <p>
+              Fora desses períodos, não aceitamos encomendas. Nesse tempo, ficam disponíveis apenas as <strong>peças da vitrine</strong> do ateliê.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-card__pill step-card__pill--rose">Como pedir</span>
+            <h3>Conversa Direta</h3>
+            <p>
+              É só enviar uma mensagem pelo formulário abaixo para conversarmos sobre a sua peça, cores, disponibilidade e entrega.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-card__pill step-card__pill--orange">O que você pode encomendar</span>
+            <h3>Acervo ou Referência Própria</h3>
+            <ul class="step-card__list">
+              <li>Uma peça inspirada no que já está no nosso acervo, podendo pedir igual ou alterar as cores.</li>
+              <li>Um <strong>modelo novo</strong>, enviando a sua referência para análise.</li>
+            </ul>
+          </article>
+
+          <article class="step-card reveal">
+            <span class="step-card__pill step-card__pill--rose">Modelos novos</span>
+            <h3>Análise de Viabilidade</h3>
+            <p>
+              Quando for um modelo novo, analisamos a viabilidade da encomenda conforme a <strong>técnica</strong>, os <strong>fios</strong> e a <strong>logística</strong> para conseguir os materiais.
+            </p>
+          </article>
+        </div>
+
+        <div class="process-note reveal">
+          <span>Fique à vontade para entrar em contato! ♡ Será um prazer conversar sobre a sua encomenda!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Encomendas & Contato -->
+    <section class="section contact" id="encomendas">
+      <div class="container contact__grid">
+        <div class="contact__info reveal">
+          <span class="eyebrow">Encomendas &amp; Dúvidas</span>
+          <h2 class="section__title">
+            Vamos tecer a sua <em class="script-accent">próxima peça</em>?
+          </h2>
+          <p class="contact__lead">
+            Monte sua mensagem ao lado sem precisar criar cadastro nem informar dados sensíveis. Combinamos cores, medidas e entrega com toda atenção.
+          </p>
+
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <span class="info-card__label">Entrega Local</span>
+                <strong data-config="localDeliverySummary">
+                  Entrega pessoalmente em Campos do Jordão e São José dos Campos
+                </strong>
+              </div>
+            </div>
+
+            <!-- Cartão direto do WhatsApp (ativado automaticamente via catalogData.ts) -->
+            <a
+              id="whatsappContactCard"
+              href="https://wa.me/5512997188156"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="info-card info-card--link"
+              hidden
+            >
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div>
+                <span class="info-card__label">WhatsApp</span>
+                <strong data-config="whatsappDisplay">(12) 99718-8156</strong>
+              </div>
+            </a>
+
+            <!-- Exibido automaticamente quando o @ do Instagram for preenchido em catalogData.ts -->
+            <a
+              id="instagramContactCard"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="info-card info-card--link"
+              hidden
+            >
+              <div class="info-card__icon info-card__icon--rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
+                </svg>
+              </div>
+              <div>
+                <span class="info-card__label">Instagram Oficial</span>
+                <strong data-config="instagram"></strong>
+              </div>
+            </a>
+
+            <div class="privacy-note">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3l7 4v5c0 4.5-3 8.2-7 9.5-4-1.3-7-5-7-9.5V7l7-4z" />
+                <path d="M9.5 12l1.8 1.8L15 10" />
+              </svg>
+              <span>
+                <strong>Privacidade primeiro:</strong> não criamos contas e não coletamos nem armazenamos nenhum dado sensível neste site.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact__form-card reveal">
+          <!-- Florzinha sutil no canto do formulário -->
+          <svg class="crochet-flower crochet-flower--form" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+            <circle cx="40" cy="18" r="13" fill="#FFD9E6" stroke="#E94E81" stroke-width="1.8" />
+            <circle cx="60" cy="33" r="13" fill="#FFD9E6" stroke="#E94E81" stroke-width="1.8" />
+            <circle cx="52" cy="57" r="13" fill="#FFD9E6" stroke="#E94E81" stroke-width="1.8" />
+            <circle cx="28" cy="57" r="13" fill="#FFD9E6" stroke="#E94E81" stroke-width="1.8" />
+            <circle cx="20" cy="33" r="13" fill="#FFD9E6" stroke="#E94E81" stroke-width="1.8" />
+            <circle cx="40" cy="40" r="11" fill="#FFC8A2" stroke="#EB6A1E" stroke-width="1.8" />
+          </svg>
+
+          <h3>Monte sua <em class="script-accent">Encomenda</em></h3>
+          <p class="contact__form-hint">
+            Preencha apenas o essencial para preparar sua mensagem — sem cadastro e sem dados sensíveis.
+          </p>
+
+          <!-- Banner dinâmico controlado pela classe OrderSeasonPolicy -->
+          <div id="seasonStatusBanner" class="season-banner" aria-live="polite"></div>
+
+          <form id="orderForm" class="order-form" novalidate>
+            <!-- Honeypot invisível contra bots -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="website">Não preencha este campo</label>
+              <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="form-group">
+              <label for="clienteNome">Como podemos te chamar?</label>
+              <input
+                type="text"
+                id="clienteNome"
+                name="clienteNome"
+                maxlength="80"
+                placeholder="Ex.: Ana Clara"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="tipoPedido">Tipo de Pedido</label>
+              <select id="tipoPedido" name="tipoPedido" required>
+                <option value="">Selecione o tipo de pedido...</option>
+                <option value="Peça da vitrine (pronta entrega)">
+                  Peça da vitrine (disponível pronta entrega)
+                </option>
+                <option
+                  value="Encomenda inspirada no acervo (igual ou em outras cores)"
+                  data-requires-open-season="true"
+                >
+                  Encomenda inspirada no acervo (igual ou em outras cores)
+                </option>
+                <option
+                  value="Modelo novo (envio de referência para análise)"
+                  data-requires-open-season="true"
+                >
+                  Modelo novo (enviar referência para análise)
+                </option>
+              </select>
+            </div>
+
+            <div id="newModelNote" class="new-model-note" hidden>
+              Para <strong>modelos novos</strong>, analisamos a viabilidade conforme a técnica, os fios e a logística dos materiais antes de confirmar a encomenda.
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pecaCategoria">Categoria / Peça</label>
+                <select id="pecaCategoria" name="pecaCategoria" required>
+                  <option value="">Selecione...</option>
+                  <option value="Bolsas">Bolsas</option>
+                  <option value="Blusas">Blusas</option>
+                  <option value="Outro Modelo">Outro Modelo</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="formaEntrega">Cidade para Entrega</label>
+                <select id="formaEntrega" name="formaEntrega" required>
+                  <option value="">Selecione...</option>
+                  <option value="Entrega pessoalmente em Campos do Jordão">
+                    Pessoalmente — Campos do Jordão
+                  </option>
+                  <option value="Entrega pessoalmente em São José dos Campos">
+                    Pessoalmente — São José dos Campos
+                  </option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="detalhesPedido">Cores, peça desejada ou descrição da referência</label>
+              <textarea
+                id="detalhesPedido"
+                name="detalhesPedido"
+                rows="4"
+                maxlength="800"
+                placeholder="Conte qual peça da vitrine/acervo você gostou, se deseja alterar as cores ou descreva o modelo novo que gostaria de enviar para análise..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Preparar Mensagem de Encomenda
+            </button>
+
+            <div
+              class="form-feedback"
+              id="formFeedback"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fitas Onduladas Rosas e Laranjas acima do Rodapé -->
+  <div class="ribbon-divider ribbon-divider--footer" aria-hidden="true">
+    <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path
+        d="M0,42 C240,108 520,6 820,58 C1080,104 1280,26 1440,48 L1440,120 L0,120 Z"
+        fill="#E94E81"
+        opacity="0.72"
+      />
+      <path
+        d="M0,66 C280,12 600,112 920,54 C1160,12 1330,74 1440,56 L1440,120 L0,120 Z"
+        fill="#FBC2D4"
+        opacity="0.88"
+      />
+      <path
+        d="M0,84 C320,48 680,118 1040,70 C1240,44 1360,82 1440,72 L1440,120 L0,120 Z"
+        fill="#EB6A1E"
+        opacity="0.82"
+      />
+      <path
+        d="M0,100 C380,76 740,120 1100,92 C1280,78 1380,98 1440,94 L1440,120 L0,120 Z"
+        fill="#472419"
+      />
+    </svg>
+  </div>
+
+  <!-- Rodapé Editorial -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#inicio" class="brand brand--light">
+          <img
+            src="images/logo-juli-fiori.jpg"
+            alt="Logo Juli Fiori — Ateliê de Crochê"
+            class="brand__emblem brand__emblem--footer"
+          />
+          <span class="brand__text">
+            <strong class="brand__name" data-config="brandName">Juli Fiori</strong>
+            <small class="brand__tagline" data-config="brandTagline">Ateliê de Crochê</small>
+          </span>
+        </a>
+        <p class="footer__desc">
+          Peças em crochê tecidas à mão com afeto, textura e cores suaves que celebram o feito sob medida.
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#atelier">O Ateliê</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#processo">Como Funciona</a></li>
+          <li><a href="#encomendas">Encomendas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#portfolio" data-jump-category="bolsas">Bolsas</a></li>
+          <li><a href="#portfolio" data-jump-category="blusas">Blusas</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Entregas</h4>
+        <ul class="footer__delivery-list">
+          <li>Campos do Jordão (entrega pessoalmente)</li>
+          <li>São José dos Campos (entrega pessoalmente)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="currentYear"></span> <span data-config="brandName">Juli Fiori</span> — <span data-config="brandTagline">Ateliê de Crochê</span>. Todos os direitos reservados.</p>
+      <p>Feito à mão com carinho • Portfólio sem coleta de dados</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do WhatsApp (ativado automaticamente ao configurar whatsappNumber) -->
+  <a
+    id="floatingWhatsapp"
+    href="#"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Conversar no WhatsApp da Juli Fiori"
+    hidden
+  >
+    <svg viewBox="0 0 24 24" fill="currentColor" width="24" height="24" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m5.82 14.07c-.24.69-1.42 1.31-1.97 1.39-.51.08-1.15.11-1.86-.11-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.93-4.3-5.08-4.5-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.13 1.01 2.09 1.32 2.39 1.47.3.15.47.12.65-.07.17-.2.74-.87.94-1.17.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.41Z" />
+    </svg>
+  </a>
+
+  <!-- Lightbox Interativo de Detalhes da Peça -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+
+    <div class="lightbox__dialog">
+      <button
+        type="button"
+        class="lightbox__close"
+        data-lightbox-close
+        aria-label="Fechar visualização"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox__media">
+        <img id="lightboxImg" src="" alt="" />
+        <div class="lightbox__nav" id="lightboxNav">
+          <button type="button" id="lightboxPrev" class="lightbox__nav-btn" aria-label="Foto anterior">
+            &larr;
+          </button>
+          <span id="lightboxCounter" class="lightbox__counter">1 / 2</span>
+          <button type="button" id="lightboxNext" class="lightbox__nav-btn" aria-label="Próxima foto">
+            &rarr;
+          </button>
+        </div>
+      </div>
+
+      <div class="lightbox__body">
+        <span id="lightboxCategory" class="pill-eyebrow pill-eyebrow--sm">Categoria</span>
+        <h3 id="lightboxTitle" class="lightbox__title">Título da Peça</h3>
+        <blockquote id="lightboxStory" class="lightbox__story"></blockquote>
+        <p class="lightbox__desc">
+          Gostou desta peça? Clique abaixo para montar sua mensagem e conversar com a Juli Fiori.
+        </p>
+
+        <button type="button" id="lightboxCta" class="btn btn--primary btn--full">
+          Quero esta peça &rarr;
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

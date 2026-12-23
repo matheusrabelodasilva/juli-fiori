@@ -1,0 +1,19 @@
+{
+  "name": "intreccio-croche",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio online em TypeScript (POO) do ateliê Intreccio — Crochê Artesanal",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  }
+}

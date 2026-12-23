@@ -1,0 +1,17 @@
+# Dependências e build
+node_modules/
+dist/
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
