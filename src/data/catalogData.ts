@@ -39,9 +39,9 @@ export const PORTFOLIO_CATEGORIES: Category[] = [
 export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
   new BagProduct({
     id: 1,
-    title: "Bolsa Intreccio",
+    title: "Bolsa Intreccio 🩷🧡🤍",
     story:
-      "Nossa peça destaque que carrega a paleta vibrante da Juli Fiori — entrelaçando laranja, rosa e branco ponto a ponto, finalizada com a nossa plaquinha dourada.",
+      "“Essa é uma das minhas bolsas favoritas, principalmente pelo significado. Quando comecei a pensar na marca, a primeira coisa que veio na minha mente era que, independentemente de qualquer coisa, eu queria que tivesse a cor laranja, rosa e branca. E assim foi! O nome dela é inspirado no primeiro nome que pensei para a marca (Intreccio), porém acabei optando pelo nosso nome atual por me identificar mais. Essa bolsa foi feita com muito carinho, espero que gostem 🥹🤍🧡🩷”",
     images: [
       "images/real-bolsa-intreccio-2.jpg",
       "images/real-bolsa-intreccio-3.jpg",

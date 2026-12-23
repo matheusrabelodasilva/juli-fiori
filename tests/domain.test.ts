@@ -27,7 +27,7 @@ describe("Domínio POO — Juli Fiori", () => {
 
     expect(repo.countByCategory("todos")).toBe(4);
     expect(repo.countByCategory("bolsas")).toBe(4);
-    expect(repo.findProductById(1)?.title).toBe("Bolsa Intreccio");
+    expect(repo.findProductById(1)?.title).toContain("Bolsa Intreccio");
     expect(repo.findProductById(2)?.title).toContain("Bolsa Dalia");
     expect(repo.findProductById(3)?.title).toContain("Bolsa Moonshadow");
     expect(repo.findProductById(4)?.title).toContain("Bolsa Notte");
