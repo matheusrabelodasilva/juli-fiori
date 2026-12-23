@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 Disallow: /src/
 Disallow: /tests/
+
+Sitemap: https://julifioriatelie.com.br/sitemap.xml
