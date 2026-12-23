@@ -1076,13 +1076,15 @@ textarea {
   flex: 1;
   overflow: hidden;
   background: var(--bg-peach-soft);
+  padding: 0.65rem 0.65rem 0;
 }
 
 .deck-photo__media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 55%;
+  border-radius: 18px;
   transition: transform 0.6s ease;
 }
 
@@ -2136,19 +2138,22 @@ textarea {
   }
 
   .lightbox__media {
-    max-height: 52vh;
-    padding: 0.75rem 0.75rem 0;
+    max-height: 54vh;
+    padding: 1rem 1rem 0.5rem;
     background: var(--bg-peach-soft);
   }
 
   .lightbox__media img {
     min-height: 0;
     height: auto;
+    width: auto;
+    max-width: 100%;
     max-height: 50vh;
-    width: 100%;
     object-fit: contain;
     object-position: center center;
-    border-radius: var(--radius-sm);
+    border-radius: 22px;
+    border: 3px solid var(--surface-white);
+    box-shadow: var(--shadow-soft);
   }
 
   .lightbox__body {
