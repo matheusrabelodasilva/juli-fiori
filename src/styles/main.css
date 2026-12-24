@@ -1159,12 +1159,26 @@ textarea {
   border-top: 1.5px dashed var(--border-rose);
 }
 
+.deck-photo__meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.18rem;
+  min-width: 0;
+}
+
 .deck-photo__name {
   font-family: var(--font-display);
-  font-size: 1.42rem;
+  font-size: 1.38rem;
   font-weight: 600;
   color: var(--ink-cocoa);
   line-height: 1.15;
+}
+
+.deck-photo__price {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--accent-orange);
+  letter-spacing: 0.01em;
 }
 
 /* Botão circular com setinha para alternar entre a foto e as especificações */
@@ -1874,8 +1888,15 @@ textarea {
   font-family: var(--font-display);
   font-size: 2.1rem;
   font-weight: 600;
-  margin: 0.6rem 0 0.75rem;
+  margin: 0.6rem 0 0.25rem;
   line-height: 1.15;
+}
+
+.lightbox__price {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--accent-orange);
+  margin-bottom: 0.9rem;
 }
 
 .lightbox__story {

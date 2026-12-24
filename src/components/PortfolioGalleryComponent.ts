@@ -255,7 +255,10 @@ export class PortfolioGalleryComponent extends BaseComponent<HTMLElement> {
             </div>
 
             <div class="deck-photo__caption">
-              <h3 class="deck-photo__name">${this.escapeHtml(product.title)}</h3>
+              <div class="deck-photo__meta">
+                <h3 class="deck-photo__name">${this.escapeHtml(product.title)}</h3>
+                <span class="deck-photo__price">${this.escapeHtml(product.formattedPrice)}</span>
+              </div>
               ${
                 hasMultiple
                   ? `

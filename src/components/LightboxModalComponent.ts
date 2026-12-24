@@ -13,6 +13,7 @@ export class LightboxModalComponent extends BaseComponent<HTMLElement> {
   private readonly imgEl: HTMLImageElement | null;
   private readonly categoryEl: HTMLElement | null;
   private readonly titleEl: HTMLElement | null;
+  private readonly priceEl: HTMLElement | null;
   private readonly storyEl: HTMLElement | null;
   private readonly counterEl: HTMLElement | null;
   private readonly navWrapEl: HTMLElement | null;
@@ -27,6 +28,7 @@ export class LightboxModalComponent extends BaseComponent<HTMLElement> {
     this.imgEl = document.getElementById("lightboxImg") as HTMLImageElement | null;
     this.categoryEl = document.getElementById("lightboxCategory");
     this.titleEl = document.getElementById("lightboxTitle");
+    this.priceEl = document.getElementById("lightboxPrice");
     this.storyEl = document.getElementById("lightboxStory");
     this.counterEl = document.getElementById("lightboxCounter");
     this.navWrapEl = document.getElementById("lightboxNav");
@@ -57,6 +59,7 @@ export class LightboxModalComponent extends BaseComponent<HTMLElement> {
     }
     if (this.categoryEl) this.categoryEl.textContent = this.product.categoryLabel;
     if (this.titleEl) this.titleEl.textContent = this.product.title;
+    if (this.priceEl) this.priceEl.textContent = this.product.formattedPrice;
     if (this.storyEl) {
       this.storyEl.textContent = this.product.story;
       this.storyEl.hidden = !this.product.story.trim();

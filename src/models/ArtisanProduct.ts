@@ -7,6 +7,7 @@ import type {
 export interface ArtisanProductBaseProps {
   readonly id: number;
   readonly title: string;
+  readonly price: number;
   readonly story: string;
   readonly category: ProductCategoryId;
   readonly categoryLabel: string;
@@ -22,18 +23,29 @@ export interface ArtisanProductBaseProps {
 export abstract class ArtisanProduct implements IIdentifiable, IWhatsAppMessageable {
   public readonly id: number;
   public readonly title: string;
+  public readonly price: number;
   public readonly story: string;
   public readonly category: ProductCategoryId;
   public readonly categoryLabel: string;
   public readonly images: readonly string[];
 
+  private static readonly BRL_FORMATTER = new Intl.NumberFormat("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  });
+
   protected constructor(props: ArtisanProductBaseProps) {
     this.id = props.id;
     this.title = props.title;
+    this.price = props.price;
     this.story = props.story;
     this.category = props.category;
     this.categoryLabel = props.categoryLabel;
     this.images = [...props.images];
+  }
+
+  public get formattedPrice(): string {
+    return ArtisanProduct.BRL_FORMATTER.format(this.price);
   }
 
   public get coverImage(): string {
@@ -60,6 +72,6 @@ export abstract class ArtisanProduct implements IIdentifiable, IWhatsAppMessagea
   }
 
   public buildWhatsAppSummary(): string {
-    return `Olá! Gostei muito da ${this.getPieceKind()} "${this.title}" (${this.categoryLabel}) que vi no portfólio da Juli Fiori. Gostaria de conversar sobre ela!`;
+    return `Olá! Gostei muito da ${this.getPieceKind()} "${this.title}" (${this.formattedPrice}) que vi no portfólio da Juli Fiori. Gostaria de conversar sobre ela!`;
   }
 }
