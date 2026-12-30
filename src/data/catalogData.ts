@@ -40,7 +40,7 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
   new BagProduct({
     id: 1,
     title: "Bolsa Intreccio 🩷🧡🤍",
-    price: 210,
+    price: 300,
     story:
       "“Essa é uma das minhas bolsas favoritas, principalmente pelo significado. Quando comecei a pensar na marca, a primeira coisa que veio na minha mente era que, independentemente de qualquer coisa, eu queria que tivesse a cor laranja, rosa e branca. E assim foi! O nome dela é inspirado no primeiro nome que pensei para a marca (Intreccio), porém acabei optando pelo nosso nome atual por me identificar mais. Essa bolsa foi feita com muito carinho, espero que gostem 🥹🤍🧡🩷”",
     images: [
@@ -71,9 +71,22 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
   new BagProduct({
     id: 4,
     title: "Bolsa Notte ✨🖤",
-    price: 120,
+    price: 150,
     story:
       "“Particularmente a minha favorita, adorei o processo de fazer ela e hoje uso ela em todo canto!” 🧶🖤✨",
     images: ["images/real-bolsa-preta-1.jpg", "images/real-bolsa-preta-2.jpg"],
+  }),
+  new BagProduct({
+    id: 5,
+    title: "Bolsa Espresso 🤎",
+    price: 130,
+    story:
+      "“Nossa bolsa espresso foi feita pensando em praticidade e versatilidade, para que ela fosse usada no dia a dia e em ocasiões especiais de forma flexível. A bolsa conta com um chaveiro removível que dá todo um charme pra ela 🤌🏻. De longe uma das mais queridinhas 🤎✨”",
+    images: [
+      "images/real-bolsa-espresso-1.jpg",
+      "images/real-bolsa-espresso-2.jpg",
+      "images/real-bolsa-espresso-3.jpg",
+      "images/real-bolsa-espresso-4.jpg",
+    ],
   }),
 ];
