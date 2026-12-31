@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://julifioriatelie.com.br/" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;"
+    content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self' https://wa.me;"
   />
   <link rel="icon" type="image/jpeg" href="images/logo-juli-fiori.jpg" />
 
@@ -743,5 +743,8 @@
   </div>
 
   <script type="module" src="/src/main.ts"></script>
+  <!-- Cloudflare Web Analytics -->
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "58265a9896b14cfdab28dacc96f64847"}'></script>
+  <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
