@@ -42,7 +42,7 @@ describe("Domínio POO — Juli Fiori", () => {
     expect(repo.findProductById(6)?.price).toBe(100);
     expect(repo.findProductById(6)?.photoCount).toBe(3);
     expect(repo.findProductById(7)?.title).toContain("Bolsa Evangeline");
-    expect(repo.findProductById(7)?.price).toBe(120);
+    expect(repo.findProductById(7)?.price).toBe(150);
     expect(repo.findProductById(7)?.photoCount).toBe(5);
     expect(repo.findProductById(1)?.formattedPrice).toContain("300,00");
     expect(PORTFOLIO_PRODUCTS.every((p) => p.story.trim().length > 0)).toBe(true);

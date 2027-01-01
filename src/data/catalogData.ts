@@ -104,7 +104,7 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
   new BagProduct({
     id: 7,
     title: "Bolsa Evangeline 🪷🌟",
-    price: 120,
+    price: 150,
     story:
       "“Essa é a nossa bolsa Evangeline, criada pra ser uma opção mais versátil e que transmita esse ar de verão também. Ela é muito especial e foi inspirada na minha princesa favorita de todos os tempos 🐸👑”",
     images: [
