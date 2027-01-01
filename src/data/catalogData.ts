@@ -111,6 +111,8 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
       "images/real-bolsa-evangeline-1.jpg",
       "images/real-bolsa-evangeline-2.jpg",
       "images/real-bolsa-evangeline-3.jpg",
+      "images/real-bolsa-evangeline-4.jpg",
+      "images/real-bolsa-evangeline-5.jpg",
     ],
   }),
 ];
