@@ -25,8 +25,8 @@ describe("Domínio POO — Juli Fiori", () => {
   it("filtra e contabiliza peças corretamente no CatalogRepository", () => {
     const repo = new CatalogRepository(PORTFOLIO_CATEGORIES, PORTFOLIO_PRODUCTS);
 
-    expect(repo.countByCategory("todos")).toBe(5);
-    expect(repo.countByCategory("bolsas")).toBe(5);
+    expect(repo.countByCategory("todos")).toBe(7);
+    expect(repo.countByCategory("bolsas")).toBe(7);
     expect(repo.findProductById(1)?.title).toContain("Bolsa Intreccio");
     expect(repo.findProductById(1)?.price).toBe(300);
     expect(repo.findProductById(2)?.title).toContain("Bolsa Dalia");
@@ -38,6 +38,12 @@ describe("Domínio POO — Juli Fiori", () => {
     expect(repo.findProductById(5)?.title).toContain("Bolsa Espresso");
     expect(repo.findProductById(5)?.price).toBe(130);
     expect(repo.findProductById(5)?.photoCount).toBe(4);
+    expect(repo.findProductById(6)?.title).toContain("Bolsa Caminos");
+    expect(repo.findProductById(6)?.price).toBe(100);
+    expect(repo.findProductById(6)?.photoCount).toBe(3);
+    expect(repo.findProductById(7)?.title).toContain("Bolsa Evangeline");
+    expect(repo.findProductById(7)?.price).toBe(120);
+    expect(repo.findProductById(7)?.photoCount).toBe(3);
     expect(repo.findProductById(1)?.formattedPrice).toContain("300,00");
     expect(PORTFOLIO_PRODUCTS.every((p) => p.story.trim().length > 0)).toBe(true);
   });

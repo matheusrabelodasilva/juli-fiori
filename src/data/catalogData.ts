@@ -89,4 +89,28 @@ export const PORTFOLIO_PRODUCTS: ArtisanProduct[] = [
       "images/real-bolsa-espresso-4.jpg",
     ],
   }),
+  new BagProduct({
+    id: 6,
+    title: "Bolsa Caminos 💜🩷🧡",
+    price: 100,
+    story:
+      "“Essa é a nossa bolsa Caminos, feita pra ser algo mais leve e divertido pra esse verão. A inspiração veio de uma personagem latina de um jogo que arrasa e com certeza arrasaria com essa bolsa 🙂‍↔️💜🩷🧡”",
+    images: [
+      "images/real-bolsa-caminos-1.jpg",
+      "images/real-bolsa-caminos-2.jpg",
+      "images/real-bolsa-caminos-3.jpg",
+    ],
+  }),
+  new BagProduct({
+    id: 7,
+    title: "Bolsa Evangeline 🪷🌟",
+    price: 120,
+    story:
+      "“Essa é a nossa bolsa Evangeline, criada pra ser uma opção mais versátil e que transmita esse ar de verão também. Ela é muito especial e foi inspirada na minha princesa favorita de todos os tempos 🐸👑”",
+    images: [
+      "images/real-bolsa-evangeline-1.jpg",
+      "images/real-bolsa-evangeline-2.jpg",
+      "images/real-bolsa-evangeline-3.jpg",
+    ],
+  }),
 ];
